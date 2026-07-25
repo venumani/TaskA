@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Tarmac</title>
+<meta name="description" content="Book a 20-minute Tarmac demo loaded with a route that looks like your own dispatch day, or reach the team directly.">
+<link rel="canonical" href="https://tarmac.example/contact.html">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tarmac">
+<meta property="og:title" content="Contact Tarmac">
+<meta property="og:description" content="Book a demo or reach the Tarmac team directly.">
+<meta property="og:url" content="https://tarmac.example/contact.html">
+<meta property="og:image" content="https://tarmac.example/og/contact.png">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "Tarmac Software, Inc.",
+  "url": "https://tarmac.example/",
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "email": "hello@tarmac.example",
+    "contactType": "sales"
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<site-header current="contact.html"></site-header>
+
+<main id="main">
+
+  <section class="section-tight" id="demo">
+    <div class="wrap grid grid-2 reveal" style="gap: var(--space-5);">
+      <div>
+        <p class="eyebrow">Contact</p>
+        <h1>Book a demo, or just ask a question</h1>
+        <p>Tell us about your fleet and we'll load a Tarmac board with a route close to your own — not a generic script. Twenty minutes, no pressure.</p>
+
+        <div class="ticket stack" data-ticket-no="DIRECT" style="margin-top: var(--space-4);">
+          <span class="notch notch-l" aria-hidden="true"></span><span class="notch notch-r" aria-hidden="true"></span>
+          <p><strong>Email</strong><br><a href="mailto:hello@tarmac.example">hello@tarmac.example</a></p>
+          <p><strong>Phone</strong><br><a href="tel:+18005550119">+1 (800) 555-0119</a></p>
+          <p><strong>Hours</strong><br>Mon–Fri, 7am–6pm ET</p>
+        </div>
+      </div>
+
+      <div>
+        <form id="contact-form" novalidate>
+          <div class="field">
+            <label for="name" class="field-required">Full name</label>
+            <input type="text" id="name" name="name" autocomplete="name" required>
+          </div>
+          <div class="field">
+            <label for="company" class="field-required">Company</label>
+            <input type="text" id="company" name="company" autocomplete="organization" required>
+          </div>
+          <div class="field">
+            <label for="email" class="field-required">Work email</label>
+            <input type="email" id="email" name="email" autocomplete="email" required>
+          </div>
+          <div class="field">
+            <label for="trucks">Trucks on the road</label>
+            <select id="trucks" name="trucks">
+              <option value="1-5">1–5</option>
+              <option value="6-15">6–15</option>
+              <option value="16-50">16–50</option>
+              <option value="50+">50+</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="message">What's slowing you down right now?</label>
+            <textarea id="message" name="message" rows="4"></textarea>
+            <span class="hint" id="message-hint">Optional — helps us load a relevant demo route.</span>
+          </div>
+          <button type="submit" class="btn btn-primary">Request demo</button>
+        </form>
+
+        <div id="form-confirmation" class="ticket" data-ticket-no="RECEIVED" hidden tabindex="-1" role="status">
+          <span class="notch notch-l" aria-hidden="true"></span><span class="notch notch-r" aria-hidden="true"></span>
+          <h3>Ticket opened</h3>
+          <p>Thanks — we'll reach out within one business day to schedule your demo. In a real deployment this form posts to our CRM; here it's a self-contained confirmation for the demo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<site-footer></site-footer>
+
+<script src="js/components.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
